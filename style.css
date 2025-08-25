@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: grid;
+  background: #d1d1d1;
+
+  padding: 100px;
+  height: 100vh;
+}
+.container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 100px 1fr;
+  grid-template-areas:
+    "searchbox sidbar"
+    " board sidbar";
+  grid-column-gap: 2px;
+  gap: 20px;
+
+  height: 100%;
+}
+.searchbox {
+  background-color: green;
+  grid-area: searchbox;
+}
+.board {
+  grid-area: board;
+  background-color: blue;
+}
+.sidbar {
+  grid-area: sidbar;
+  background-color: red;
+}
