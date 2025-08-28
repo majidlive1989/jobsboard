@@ -7,17 +7,13 @@ body {
   display: grid;
   background: #d1d1d1;
 
-  padding: 100px;
+  padding: 20px;
   height: 100vh;
   font-family: Poppins;
-font-weight: 500;
-font-style: Medium;
-font-size: 16px;
-line-height: 100%;
-
-
-
-
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
 }
 .container {
   display: grid;
@@ -33,125 +29,118 @@ line-height: 100%;
   padding-bottom: 50px;
 }
 .searchbox {
-  background: 
-linear-gradient(0deg, #F1F0F6, #F1F0F6);
-border-radius: 16px;
- grid-area: searchbox;
-     display: flex;
-    flex-direction: row;
-    padding: 32px 16px;
-}
-.forms{
+  background: linear-gradient(0deg, #f1f0f6, #f1f0f6);
+  border-radius: 16px;
+  grid-area: searchbox;
   display: flex;
-    flex-direction: row;
-    height: 100%;
-    justify-content: space-around;
+  flex-direction: row;
+  padding: 32px 16px;
 }
-.searchform{
+.forms {
+  display: flex;
+  flex-direction: row;
+  height: 100%;
+  justify-content: space-around;
+}
+.searchform {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
   justify-content: center;
   border-right: 1px solid gray;
-  
 }
-.serachboxform{
+.serachboxform {
   display: flex;
   flex-direction: row;
- 
+
   justify-content: center;
   align-items: center;
   background-color: white;
   padding: 16px 32px;
 }
-.serachboxform input{
-width: 760px;
-
-
+.serachboxform input {
+  width: 760px;
 }
 
 .sidbar {
   grid-area: sidbar;
-  background-color: #FFFFFF;
-  border-radius: 16px;padding: 16px 8px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 16px 8px;
 }
-.sidcontent{
+.sidcontent {
   display: flex;
   flex-direction: column;
   column-gap: 20px;
 }
-.sidtitle{
+.sidtitle {
   display: flex;
   flex-direction: column;
   padding: 32px 24px;
-  
-  
 }
-.sidtitle h2{
+.sidtitle h2 {
   padding: 20px 0;
   padding-bottom: 16px;
 }
-.sidtitle h3{
+.sidtitle h3 {
   padding: 20px 0;
   color: gray;
-  
 }
-.sidtitle button{
-  color: #FF60A3;
-  background-color: #FFE4EF;
+.sidtitle button {
+  color: #ff60a3;
+  background-color: #ffe4ef;
   display: flex;
-  
+
   padding: 4px 8px;
   border-radius: 25px;
   border: none;
   font-size: 16px;
-  font-family:Poppins;
+  font-family: Poppins;
   width: fit-content;
 }
-.hrsside{
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
+.hrsside {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
 }
-.butns{
-  background-color: #FF60A3;
- width: 125px;
- height: 50px;
- border-radius: 16px;
- padding: 12px 32px;
- color: white;
- border: none;
-
+.butns {
+  background-color: #ff60a3;
+  width: 125px;
+  height: 50px;
+  border-radius: 16px;
+  padding: 12px 32px;
+  color: white;
+  border: none;
 }
 .board {
   grid-area: board;
-  background-color: #F1F0F6;
+  background-color: #f1f0f6;
   /* display: grid;
 grid-template-columns: repeat(5, 1fr);
 grid-template-rows: repeat(5, 1fr); */
-display: flex;
-flex-direction: column;
-border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
 }
-.title{
+.title {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   padding: 30px 30px;
 }
-.card{
+.card {
   display: grid;
   grid-template-columns: repeat(2, 400px);
-grid-template-rows: repeat(3, 1fr);
-gap: 50px;
-justify-content: space-around;
-align-items: center ;
-padding: 25px 25px ;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 50px;
+  justify-content: space-around;
+  align-items: center;
+  padding: 25px 25px;
 }
-.cards{
+.cards {
   display: flex;
   background-color: white;
   flex-direction: column;
@@ -160,55 +149,45 @@ padding: 25px 25px ;
   gap: 20px;
   padding: 15px 40px;
 }
-.first{
+.first {
   display: flex;
   flex-direction: row;
 }
-.jobtitle{
-      display: flex
-;
-    flex-direction: column;
-      padding: 10px;
-      gap: 30px;
+.jobtitle {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  gap: 30px;
 }
-.jobtitle h3{
-color: #21212199;
-font-size: 15px
-;
+.jobtitle h3 {
+  color: #21212199;
+  font-size: 15px;
 }
-.expriences{
+.expriences {
   display: flex;
   flex-direction: row;
-  gap:8px;
-  
-
-
+  gap: 8px;
 }
-.expriences h5{
-   background: #21212114;
-   padding: 5px 8px;
-   border-radius: 90px;
-   color:  gray;
-   font-style: regualar;
-   font-size: 14px;
-   font-weight: 400;
-
+.expriences h5 {
+  background: #21212114;
+  padding: 5px 8px;
+  border-radius: 90px;
+  color: gray;
+  font-style: regualar;
+  font-size: 14px;
+  font-weight: 400;
 }
-.salary{
+.salary {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
 }
-.salarybids{
-
- display: flex
-;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-
+.salarybids {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
-.postedtime{
-color:  #21212199;
-
+.postedtime {
+  color: #21212199;
 }
