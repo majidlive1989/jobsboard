@@ -17,6 +17,7 @@ line-height: 100%;
 
 
 
+
 }
 .container {
   display: grid;
@@ -29,6 +30,7 @@ line-height: 100%;
   gap: 20px;
 
   height: 100%;
+  padding-bottom: 50px;
 }
 .searchbox {
   background: 
@@ -71,7 +73,48 @@ width: 760px;
 
 .sidbar {
   grid-area: sidbar;
-  background-color: red;
+  background-color: #FFFFFF;
+  border-radius: 16px;padding: 16px 8px;
+}
+.sidcontent{
+  display: flex;
+  flex-direction: column;
+  column-gap: 20px;
+}
+.sidtitle{
+  display: flex;
+  flex-direction: column;
+  padding: 32px 24px;
+  
+  
+}
+.sidtitle h2{
+  padding: 20px 0;
+  padding-bottom: 16px;
+}
+.sidtitle h3{
+  padding: 20px 0;
+  color: gray;
+  
+}
+.sidtitle button{
+  color: #FF60A3;
+  background-color: #FFE4EF;
+  display: flex;
+  
+  padding: 4px 8px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  font-family:Poppins;
+  width: fit-content;
+}
+.hrsside{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
 }
 .butns{
   background-color: #FF60A3;
@@ -115,7 +158,7 @@ padding: 25px 25px ;
   height: 205px;
   border-radius: 16px;
   gap: 20px;
-  padding: 30px 40px;
+  padding: 15px 40px;
 }
 .first{
   display: flex;
@@ -130,6 +173,7 @@ padding: 25px 25px ;
 }
 .jobtitle h3{
 color: #21212199;
+font-size: 15px
 ;
 }
 .expriences{
